@@ -1,0 +1,31 @@
+# Utheversity
+> Comprehensive business management hub, AI creator app ecosystem, and growth suite for entrepreneurs, startups, and viral content creators.
+
+## Creator & Productivity Suite (u-theApps)
+- [u-theREEL](https://www.utheversity.com/home): Video clipping and multi-platform viral content distribution app.
+- [u-theEDIT](https://www.utheversity.com/home): Document editing, conversion tools, and media formatting utilities.
+- [u-theSCRIPT](https://www.utheversity.com/home): AI copywriting, script generation, and narrative planning.
+- [u-theLOGO](https://www.utheversity.com/home): Brand visual identity builder and automated logo engine.
+- [u-theMOJI](https://www.utheversity.com/home): Custom emoji design and branded avatar creation tools.
+- [u-theSKIN](https://www.utheversity.com/home): UI aesthetics, color system guidelines, and visual layout assets.
+- [u-theMATH](https://www.utheversity.com/home): Business analytics, ROI tracking, and financial projection tools.
+- [u-theLIGHT](https://www.utheversity.com/home): Studio-grade video lighting controls, FX channels, and rendering filters.
+- [u-theSMILE](https://www.utheversity.com/home): Free AI-powered content companion driven by the U-PILOT engine.
+
+## Business & Growth Services
+- [u-theINC](https://www.utheversity.com/start-your-company): Official state business incorporation, legal filing, and compliance consulting.
+- [u-theMEDIA](https://www.utheversity.com/u-themedia): High-ROAS digital ad campaigns, targeted marketing, and search placement.
+- [u-theWEB](https://www.utheversity.com/custom-website): Custom web layout design, e-commerce integration, and web app architecture.
+- [u-theJOBS](https://www.utheversity.com/u-thepost): On-demand staffing solutions, talent recruitment, and team building.
+- [Social Dial](https://www.utheversity.com/home): Managed social media acquisition funnels and audience growth management.
+- [Sales Training](https://www.utheversity.com/home): High-ticket closing courses, objection handling, and communication strategy.
+
+## Memberships & Core Links
+- [All-Access Pass](https://www.utheversity.com/home): $9.99/mo universal membership for uncapped exports and app permissions.
+- [Future With Us](https://www.utheversity.com/home): Platform roadmap, career opportunities, and partner programs.
+
+## Legal & Compliance
+- [Terms & Conditions](https://www.utheversity.com/terms-conditions): Terms governing subscription usage and app services.
+- [Privacy Policy](https://www.utheversity.com/privacy-policy): Platform data protection policies and user rights.
+- [Refund Policy](https://www.utheversity.com/refund-policy): Subscription cancellation details and refund terms.
+- [Safety & Regulations](https://www.utheversity.com/safety-regulations): Community guidelines and security standards.
